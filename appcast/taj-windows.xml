@@ -20,6 +20,21 @@
     <language>en</language>
     <!-- Items are added by each release; newest first. -->
     <item>
+      <title>Take a Joke 2.0.3</title>
+      <description><![CDATA[
+        <p>Fixes a freeze in bigger games: with six or more players, the last
+        answer could take a long time to appear, or not appear at all. It now
+        shows the moment it's revealed.</p>
+      ]]></description>
+      <pubDate>Thu, 26 Nov 2026 14:05:23 GMT</pubDate>
+      <sparkle:version>2.0.3</sparkle:version>
+      <sparkle:os>windows</sparkle:os>
+      <enclosure
+        url="https://github.com/AppRevolt-LLC/downloads/releases/download/taj-windows/TakeAJoke-Setup-2.0.3.exe"
+        length="107499584"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Take a Joke 2.0.0</title>
       <description><![CDATA[
         <p>A whole new look: Take a Joke has been redesigned, from the main
